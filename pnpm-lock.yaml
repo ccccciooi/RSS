@@ -401,8 +401,8 @@ importers:
         specifier: 10.1.0
         version: 10.1.0(supports-color@10.2.2)
       teleproto:
-        specifier: 1.234.0
-        version: 1.234.0
+        specifier: 1.237.0
+        version: 1.237.0
       title:
         specifier: 4.0.1
         version: 4.0.1
@@ -3627,6 +3627,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -5482,8 +5483,8 @@ packages:
     resolution: {integrity: sha512-lkukzdoGngZHJZXxW4S/E4Fp9ghTDlyZXrQGRNoJ/LXvDKcXUTq2sg5yQe74po7Voea6n/IN09+wE/QvJMiifA==}
     engines: {node: '>=18'}
 
-  teleproto@1.234.0:
-    resolution: {integrity: sha512-teKjZmnoj9VsG7L4XuS0MboyGsRinSYTcwpKxmHcunmkTHhNDvPIHKUwMv/nC9uOYsckk8tkXcJfaynNJSdLig==}
+  teleproto@1.237.0:
+    resolution: {integrity: sha512-oOCBO4i+DiMOj+budzDk14HZeicCCWrh7nZlPNyz6JhSd/syHvu7sejPEN99UCbduAtetnz4OukE68TMbNTHzg==}
     engines: {node: '>=18'}
 
   text-hex@1.0.0:
@@ -10708,7 +10709,7 @@ snapshots:
       minizlib: 3.1.0
       yallist: 5.0.0
 
-  teleproto@1.234.0:
+  teleproto@1.237.0:
     dependencies:
       big-integer: 1.6.52
       buffer: 6.0.3
