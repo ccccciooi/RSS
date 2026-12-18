@@ -323,8 +323,8 @@ importers:
         specifier: 2.12.2
         version: 2.12.2
       ioredis:
-        specifier: 6.1.0
-        version: 6.1.0(supports-color@10.2.2)
+        specifier: 6.2.0
+        version: 6.2.0(supports-color@10.2.2)
       ip-regex:
         specifier: 5.0.0
         version: 5.0.0
@@ -3627,6 +3627,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -4206,8 +4207,8 @@ packages:
   inspector@0.5.0:
     resolution: {integrity: sha512-qs91uK2uL3Bjcl+zSe088cR2Jh8TWgjifv54jsIvr593q92rUPFaTo+WZGvoyMgsRZWusZQR6JJmNA913QSZ+A==}
 
-  ioredis@6.1.0:
-    resolution: {integrity: sha512-0ooWUoxEiWEcCA0FFBsmCnYHnjiFgWPQwA144NxpQzLIVkW20JUjAoKtMg+7spFn+6OAI68XwpcLcGKW5xe4UA==}
+  ioredis@6.2.0:
+    resolution: {integrity: sha512-83CkI1bvtxX/Cw02kXUpLe4vrc5UX1N4q3iQawwXTiM2/+G0zSzkvUrTxn8fW4dCuWe5yDOd/HoYfmGLtk4Nfg==}
     engines: {node: '>=20.0.0'}
 
   ip-address@10.7.6:
@@ -9144,7 +9145,7 @@ snapshots:
       endpoint: 0.4.5
       ws: 0.7.2
 
-  ioredis@6.1.0(supports-color@10.2.2):
+  ioredis@6.2.0(supports-color@10.2.2):
     dependencies:
       '@ioredis/commands': 2.4.0
       debug: 4.4.3(supports-color@10.2.2)
